@@ -1,0 +1,908 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3d建模网站_在线3D模型制作平台_云端建模软件推荐</title>
+<meta name="description" content="星模云是专业的3d建模网站，提供在线3D模型制作、云端渲染、材质库与团队协作，覆盖工业设计、建筑可视化、电商展示与游戏资产等场景。">
+<meta name="keywords" content="3d建模网站,在线3D建模,云端建模,3D模型制作,建模软件">
+<link rel="canonical" href="https://www.xingmoyun.example/">
+<meta name="theme-color" content="#1b2440">
+<meta property="og:title" content="3d建模网站_在线3D模型制作平台_云端建模软件推荐">
+<meta property="og:description" content="星模云是专业的3d建模网站，提供在线3D模型制作、云端渲染、材质库与团队协作。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --ink:#18203a;
+  --ink-2:#3d4a68;
+  --ink-3:#6a7896;
+  --brand:#2f5de0;
+  --brand-d:#1f43b0;
+  --brand-l:#e7edff;
+  --accent:#f08a3c;
+  --accent-l:#fff1e4;
+  --line:#dfe4f0;
+  --bg:#f5f7fc;
+  --bg-2:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(24,32,58,.10);
+  --shadow-s:0 2px 10px rgba(24,32,58,.07);
+  --max:1140px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none;transition:color .2s}
+a:hover{color:var(--brand-d)}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em}
+p{margin:0 0 1em}
+ul{margin:0;padding:0;list-style:none}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:92%;max-width:var(--max);margin:0 auto}
+
+/* ===== 顶部导航 ===== */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.5rem;font-weight:800;font-size:1.22rem;
+  color:var(--ink);letter-spacing:.5px;flex-shrink:0;
+}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;flex-shrink:0;
+  background:linear-gradient(135deg,var(--brand),#6f8ff0 60%,var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.86rem;font-weight:700;
+}
+.nav-links{display:flex;gap:.25rem;margin-left:auto;flex-wrap:wrap}
+.nav-links a{
+  color:var(--ink-2);padding:.45rem .78rem;border-radius:9px;font-size:.95rem;font-weight:500;
+}
+.nav-links a:hover,.nav-links a.active{background:var(--brand-l);color:var(--brand-d)}
+.nav-cta{
+  background:var(--brand);color:#fff!important;padding:.5rem 1.05rem;border-radius:10px;
+  font-weight:600;font-size:.95rem;white-space:nowrap;
+}
+.nav-cta:hover{background:var(--brand-d)}
+.menu-toggle{
+  display:none;margin-left:auto;background:#fff;border:1px solid var(--line);
+  border-radius:10px;padding:.4rem .6rem;cursor:pointer;color:var(--ink);
+}
+.menu-toggle span{display:block;width:22px;height:2px;background:var(--ink);margin:4px 0;border-radius:2px}
+
+/* ===== 首屏 ===== */
+.hero{
+  background:
+    radial-gradient(900px 400px at 85% -10%, #dfe7ff 0%, rgba(223,231,255,0) 70%),
+    radial-gradient(700px 380px at 5% 110%, #ffead7 0%, rgba(255,234,215,0) 70%),
+    linear-gradient(180deg,#ffffff 0%,#eef2fd 100%);
+  padding:3.4rem 0 3rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center}
+.badge{
+  display:inline-block;background:var(--accent-l);color:#b85a12;
+  font-size:.8rem;font-weight:700;padding:.28rem .8rem;border-radius:999px;margin-bottom:1rem;
+  border:1px solid #ffd7b4;
+}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.55rem);margin-bottom:.7rem}
+.hero h1 em{color:var(--brand);font-style:normal}
+.hero-lead{font-size:1.03rem;color:var(--ink-2);max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;padding:.72rem 1.4rem;border-radius:12px;
+  font-weight:600;font-size:.98rem;cursor:pointer;border:1px solid transparent;transition:.22s;font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow-s)}
+.btn-primary:hover{background:var(--brand-d);transform:translateY(-2px);color:#fff}
+.btn-ghost{background:#fff;color:var(--brand-d);border-color:#c9d5f8}
+.btn-ghost:hover{background:var(--brand-l);transform:translateY(-2px)}
+.hero-stats{display:flex;gap:2rem;margin-top:2rem;flex-wrap:wrap}
+.hero-stats b{display:block;font-size:1.5rem;color:var(--brand-d)}
+.hero-stats span{font-size:.86rem;color:var(--ink-3)}
+.hero-figure{
+  position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);
+  background:linear-gradient(140deg,#c8d6ff,#f2f6ff);
+  border:1px solid #e3e9fa;
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:1.6rem 1.2rem .9rem;
+  background:linear-gradient(180deg,rgba(18,24,48,0),rgba(18,24,48,.82));
+  color:#fff;font-size:.86rem;
+}
+
+/* ===== 通用 section ===== */
+.section{padding:3.4rem 0}
+.section-head{max-width:44em;margin-bottom:2rem}
+.section-head .kicker{
+  color:var(--brand);font-weight:700;font-size:.82rem;letter-spacing:2px;text-transform:uppercase;
+}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,1.95rem);margin-top:.35rem}
+.section-head p{color:var(--ink-2);margin-bottom:0}
+.alt{background:var(--bg-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* ===== 能力卡片 ===== */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c6d3fa}
+.card .ico{
+  width:44px;height:44px;border-radius:12px;background:var(--brand-l);color:var(--brand-d);
+  display:grid;place-items:center;font-size:1.15rem;margin-bottom:.85rem;font-weight:700;
+}
+.card h3{font-size:1.06rem;margin-bottom:.4rem}
+.card p{font-size:.93rem;color:var(--ink-2);margin-bottom:0}
+
+/* ===== 工具筛选 ===== */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  background:#fff;border:1px solid var(--line);color:var(--ink-2);border-radius:999px;
+  padding:.42rem 1rem;font-size:.9rem;cursor:pointer;font-family:inherit;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-d)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:.35rem .5rem .35rem 1rem;flex:1;min-width:220px;
+}
+.search-box input{border:0;outline:none;font-size:.93rem;flex:1;font-family:inherit;background:transparent;color:var(--ink)}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.4rem .95rem;
+  font-size:.88rem;cursor:pointer;font-family:inherit;
+}
+.tool-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:1.1rem}
+.tool{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;
+}
+.tool:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.tool img{aspect-ratio:16/9;object-fit:cover;width:100%;background:#e8eefb}
+.tool-body{padding:1.05rem 1.1rem 1.15rem;display:flex;flex-direction:column;flex:1}
+.tool-body h3{font-size:1.02rem;margin-bottom:.35rem}
+.tool-tag{
+  align-self:flex-start;font-size:.75rem;font-weight:700;color:var(--brand-d);
+  background:var(--brand-l);padding:.16rem .6rem;border-radius:6px;margin-bottom:.5rem;
+}
+.tool-body p{font-size:.9rem;color:var(--ink-2);flex:1}
+.tool-foot{display:flex;align-items:center;justify-content:space-between;margin-top:.7rem;gap:.5rem}
+.link-copy{
+  background:transparent;border:1px solid var(--line);border-radius:9px;padding:.32rem .7rem;
+  font-size:.82rem;color:var(--ink-2);cursor:pointer;font-family:inherit;transition:.2s;
+}
+.link-copy:hover{border-color:var(--brand);color:var(--brand-d)}
+.link-copy.done{border-color:#1aa46b;color:#158255;background:#eafaf3}
+.empty-tip{padding:2rem;text-align:center;color:var(--ink-3);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* ===== 流程 ===== */
+.flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1.1rem;counter-reset:step}
+.flow li{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;position:relative;
+}
+.flow li::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  font-size:1.5rem;font-weight:800;color:#c3d0f7;display:block;margin-bottom:.4rem;
+}
+.flow li h3{font-size:1rem}
+.flow li p{font-size:.9rem;color:var(--ink-2);margin-bottom:0}
+
+/* ===== 行业场景 ===== */
+.scene-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.2rem}
+.scene{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:grid;grid-template-columns:110px 1fr;gap:0;transition:box-shadow .25s;
+}
+.scene:hover{box-shadow:var(--shadow)}
+.scene img{height:100%;min-height:120px;object-fit:cover}
+.scene-text{padding:1rem 1.1rem}
+.scene-text h3{font-size:1rem;margin-bottom:.3rem}
+.scene-text p{font-size:.9rem;color:var(--ink-2);margin-bottom:0}
+
+/* ===== 引用/点评 ===== */
+.quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.1rem}
+.quote{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand);
+  border-radius:12px;padding:1.2rem 1.3rem;
+}
+.quote p{font-size:.95rem;color:var(--ink-2);font-style:normal}
+.quote .who{font-size:.84rem;color:var(--ink-3);font-weight:600;margin-bottom:0}
+
+/* ===== 互动条 ===== */
+.action-row{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-top:1.4rem}
+.act{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.5rem 1.05rem;
+  font-size:.9rem;cursor:pointer;font-family:inherit;color:var(--ink-2);display:inline-flex;
+  align-items:center;gap:.4rem;transition:.2s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-d);transform:translateY(-2px)}
+.act.on{background:var(--brand-l);border-color:var(--brand);color:var(--brand-d);font-weight:600}
+.act.fav.on{background:var(--accent-l);border-color:#f3a86a;color:#b85a12}
+
+/* ===== FAQ ===== */
+.faq{display:grid;gap:.75rem;max-width:52em}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;padding:1rem 1.2rem;
+  font-size:.99rem;font-weight:600;color:var(--ink);cursor:pointer;font-family:inherit;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--brand-d)}
+.faq-q .plus{color:var(--brand);font-size:1.2rem;transition:transform .25s;flex-shrink:0}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;color:var(--ink-2);font-size:.93rem}
+.faq-item.open .faq-a{display:block}
+
+/* ===== 数字化面板 ===== */
+.panel{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1rem;
+  background:linear-gradient(135deg,#1b2748,#2b3a68);color:#fff;border-radius:20px;padding:2rem;
+}
+.panel div b{display:block;font-size:1.7rem;color:#ffd6b0}
+.panel div span{font-size:.88rem;color:#c3cde8}
+
+/* ===== 页脚 ===== */
+.site-footer{background:#151d33;color:#b9c4dd;padding:2.8rem 0 1.6rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.1fr;gap:2rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin-bottom:.8rem}
+.site-footer a{color:#b9c4dd;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.site-footer li{margin-bottom:.45rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;
+  font-size:.83rem;color:#8b99b8;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;
+}
+
+/* ===== 返回顶部 & Toast ===== */
+.to-top{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.15rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-d)}
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#1b2748;color:#fff;padding:.65rem 1.2rem;border-radius:10px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:90;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ===== 响应式 ===== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .menu-toggle{display:block}
+  .nav-links{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;padding:.6rem 4%;gap:.2rem;display:none;box-shadow:var(--shadow);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7rem .8rem;width:100%}
+  .nav-cta{text-align:center}
+  .section{padding:2.4rem 0}
+  .hero{padding:2.2rem 0 2rem}
+  .hero-stats{gap:1.3rem}
+  .scene{grid-template-columns:1fr}
+  .scene img{min-height:150px}
+  .footer-grid{grid-template-columns:1fr}
+  .panel{padding:1.5rem}
+}
+@media (max-width:480px){
+  .hero-actions .btn{width:100%;justify-content:center}
+  .filter-bar{flex-direction:column;align-items:stretch}
+  .search-box{min-width:0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header" id="top">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="星模云 3d建模网站 首页">
+      <span class="mark" aria-hidden="true">3D</span>星模云
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="展开导航菜单" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#capability">平台能力</a>
+      <a href="#tools">工具矩阵</a>
+      <a href="#workflow">建模流程</a>
+      <a href="#scenes">行业场景</a>
+      <a href="#voices">用户点评</a>
+      <a href="#faq">常见问题</a>
+      <a class="nav-cta" href="#tools">立即试用</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- 首屏 -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">在线3D建模 · 浏览器即开即用</span>
+        <h1>星模云：面向设计团队的<em>3d建模网站</em></h1>
+        <p class="hero-lead">星模云把多边形建模、参数化曲面、PBR 材质与云端渲染放进同一套浏览器工作台。无需安装客户端，打开网页就能完成从白模搭建到高清出图的完整链路，让3D模型制作、方案评审与跨团队协作在一条流程里完成。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#tools">查看工具矩阵</a>
+          <a class="btn btn-ghost" href="#workflow">了解建模范式</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>12.6万+</b><span>在线协作项目</span></div>
+          <div><b>38秒</b><span>单帧云渲染均值</span></div>
+          <div><b>96%</b><span>模型一次通过率</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1633356122544-f134324a6cee?auto=format&fit=crop&w=900&q=80" alt="在星模云3d建模网站中搭建的工业产品三维模型工作视图" loading="eager" width="900" height="675">
+        <figcaption>星模云工作台：实时拓扑显示与亚毫米级曲面校验，让每一个倒角都可回溯。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 平台能力 -->
+  <section class="section" id="capability">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Platform</span>
+        <h2>为什么选择在线的3d建模网站</h2>
+        <p>传统的桌面建模软件依赖高性能本地机器与长时间的版本管理，而星模云把算力、素材与协作规则放进云端，让模型资产始终处于可追溯、可复用的状态。以下五项能力构成了平台的底座。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="ico" aria-hidden="true">◆</div>
+          <h3>免安装的浏览器建模</h3>
+          <p>基于 WebGL 与 WebGPU 双引擎调度，打开浏览器即可进入建模视图。无需下载数 GB 的安装包，也不需要为插件版本冲突反复排查环境。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">◈</div>
+          <h3>参数化与非破坏性修改</h3>
+          <p>倒角、布尔、阵列、放样等操作全部保留历史栈，调整参数后模型即时更新。修改需求变化时不必重做整条建模链条，是3D模型制作效率提升的关键。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">◇</div>
+          <h3>云端批量渲染</h3>
+          <p>分布式节点支持多视角批量排队，最高 8K 分辨率 PBR 出图。渲染任务在后台执行，关闭页面后仍会继续并推送结果通知。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">✦</div>
+          <h3>材质与模型素材库</h3>
+          <p>超过两万组扫描级 PBR 材质与可商用基础模型，支持一键替换材质通道并自动重算法线与环境遮蔽，缩短从白模到成图的距离。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">✧</div>
+          <h3>多人实时协作</h3>
+          <p>同一场景支持多人分区域编辑，拾取、移动与修改动作实时同步。审阅者可以留下空间标注，批注直接钉在模型的指定面上。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">◆</div>
+          <h3>格式互通与导出</h3>
+          <p>支持 glTF、FBX、OBJ、STL、USDZ 等主流格式的双向转换，导出时自动做单位换算与网格合并，减少下游环节的返工。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 工具矩阵 -->
+  <section class="section alt" id="tools">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Tool Matrix</span>
+        <h2>按场景筛选适合你的3D建模工具</h2>
+        <p>星模云将建模能力切分为若干轻量工具，你可以按项目类型选择入口。下方支持关键词搜索与标签筛选，帮助团队快速定位工作流。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="search-box">
+          <input type="search" id="toolSearch" placeholder="搜索工具名称或用途，例如 曲面、渲染、电商" aria-label="搜索建模工具">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <button class="chip active" data-tag="all" type="button">全部</button>
+        <button class="chip" data-tag="建模" type="button">建模</button>
+        <button class="chip" data-tag="渲染" type="button">渲染</button>
+        <button class="chip" data-tag="电商" type="button">电商</button>
+        <button class="chip" data-tag="建筑" type="button">建筑</button>
+        <button class="chip" data-tag="协作" type="button">协作</button>
+      </div>
+
+      <div class="tool-grid" id="toolGrid">
+        <article class="tool" data-tag="建模" data-name="参数化曲面建模器">
+          <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=640&q=80" alt="参数化曲面建模工具中的工业零件曲面设计界面" loading="lazy" width="640" height="360">
+          <div class="tool-body">
+            <span class="tool-tag">建模</span>
+            <h3>参数化曲面建模器</h3>
+            <p>面向精密外壳与曲面造型，用放样与引导线控制曲率连续性，适合3D建模网站新手快速上手工业造型。</p>
+            <div class="tool-foot">
+              <button class="link-copy" type="button" data-copy="参数化曲面建模器">复制链接</button>
+              <button class="act fav" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="tool" data-tag="渲染" data-name="云端批量渲染队列">
+          <img src="https://images.unsplash.com/photo-1620641788421-7a1c342ea42e?auto=format&fit=crop&w=640&q=80" alt="云端渲染队列中的三维场景光照测试画面" loading="lazy" width="640" height="360">
+          <div class="tool-body">
+            <span class="tool-tag">渲染</span>
+            <h3>云端批量渲染队列</h3>
+            <p>一次提交多个相机角度与材质方案，节点自动分配任务，成图后自动压缩并归档到项目空间。</p>
+            <div class="tool-foot">
+              <button class="link-copy" type="button" data-copy="云端批量渲染队列">复制链接</button>
+              <button class="act fav" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="tool" data-tag="电商" data-name="商品白底图一键出图">
+          <img src="https://images.unsplash.com/photo-1560343090-f0409e92791a?auto=format&fit=crop&w=640&q=80" alt="电商商品三维模型白底展示图的建模场景" loading="lazy" width="640" height="360">
+          <div class="tool-body">
+            <span class="tool-tag">电商</span>
+            <h3>商品白底图一键出图</h3>
+            <p>导入商品模型后自动套用棚拍光位与白底模板，输出主图与详情图所需的多角度素材，减少实拍成本。</p>
+            <div class="tool-foot">
+              <button class="link-copy" type="button" data-copy="商品白底图一键出图">复制链接</button>
+              <button class="act fav" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="tool" data-tag="建筑" data-name="建筑体块推敲工具">
+          <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=640&q=80" alt="建筑体块推敲阶段的三维空间模型与日照分析" loading="lazy" width="640" height="360">
+          <div class="tool-body">
+            <span class="tool-tag">建筑</span>
+            <h3>建筑体块推敲工具</h3>
+            <p>在场地底图上快速拉出体量，联动计算容积率与日照角，方案阶段即可完成多轮对比推敲。</p>
+            <div class="tool-foot">
+              <button class="link-copy" type="button" data-copy="建筑体块推敲工具">复制链接</button>
+              <button class="act fav" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="tool" data-tag="协作" data-name="团队评审与批注">
+          <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=640&q=80" alt="设计团队在3d建模网站中共同评审三维模型方案" loading="lazy" width="640" height="360">
+          <div class="tool-body">
+            <span class="tool-tag">协作</span>
+            <h3>团队评审与批注</h3>
+            <p>把模型链接发给同事或客户，对方无需安装软件即可旋转查看，并在具体位置留下可追踪的修改意见。</p>
+            <div class="tool-foot">
+              <button class="link-copy" type="button" data-copy="团队评审与批注">复制链接</button>
+              <button class="act fav" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="tool" data-tag="建模" data-name="拓扑优化与减面">
+          <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=640&q=80" alt="三维网格拓扑优化前后的线框对比视图" loading="lazy" width="640" height="360">
+          <div class="tool-body">
+            <span class="tool-tag">建模</span>
+            <h3>拓扑优化与减面</h3>
+            <p>在不破坏轮廓的前提下压缩面数，为实时渲染与移动端展示准备轻量化模型，导出前自动检查法线朝向。</p>
+            <div class="tool-foot">
+              <button class="link-copy" type="button" data-copy="拓扑优化与减面">复制链接</button>
+              <button class="act fav" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="empty-tip" id="emptyTip" hidden>没有匹配的工具，试试「建模」「渲染」「电商」等关键词。</div>
+
+      <div class="action-row">
+        <button class="act" id="likeBtn" type="button" aria-pressed="false">点赞 · <span id="likeCount">328</span></button>
+        <button class="act" id="shareBtn" type="button">分享页面</button>
+        <button class="act" id="copyBtn" type="button">复制本页链接</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 建模流程 -->
+  <section class="section" id="workflow">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Workflow</span>
+        <h2>一个完整3D模型从构思到交付的四步路径</h2>
+        <p>在星模云上，3D模型制作被拆解为可协作、可复盘的四个阶段。每一步都留下版本记录，团队可以随时回到任意节点重新出发。</p>
+      </div>
+      <ol class="flow">
+        <li>
+          <h3>需求澄清与参考收集</h3>
+          <p>把产品尺寸、使用场景与关键视觉特征写进项目卡片，同事可以在线补充参考图，避免建模方向跑偏。</p>
+        </li>
+        <li>
+          <h3>白模搭建与比例校验</h3>
+          <p>先用基础体块确认比例关系，通过视图叠加对比参考线，确认轮廓无误后再进入细节雕刻。</p>
+        </li>
+        <li>
+          <h3>细节建模与材质贴图</h3>
+          <p>添加倒角、接缝与微小结构，套用 PBR 材质并校准粗糙度与金属度，让模型在光照下表现可信。</p>
+        </li>
+        <li>
+          <h3>渲染出图与格式交付</h3>
+          <p>提交云端渲染队列，同时导出 glTF 与 FBX，自动打包贴图与说明文档，交付给下游团队直接使用。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 行业场景 -->
+  <section class="section alt" id="scenes">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Scenarios</span>
+        <h2>这些行业正在使用在线3D建模平台</h2>
+        <p>从产品发布到空间展示，三维内容已经成为品牌表达的基础语言。以下场景来自星模云真实用户的典型工作方式，可作为团队引入3d建模网站的参考。</p>
+      </div>
+      <div class="scene-grid">
+        <article class="scene">
+          <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=480&q=80" alt="运动鞋三维模型用于电商详情页展示" loading="lazy" width="480" height="320">
+          <div class="scene-text">
+            <h3>电商与消费品</h3>
+            <p>新品尚未投产时先生成三维模型，用于详情页主图与短视频素材，同一模型可反复更换配色与场景。</p>
+          </div>
+        </article>
+        <article class="scene">
+          <img src="https://images.unsplash.com/photo-1503387837-b154d5074bd2?auto=format&fit=crop&w=480&q=80" alt="建筑立面与室内空间的三维可视化模型" loading="lazy" width="480" height="320">
+          <div class="scene-text">
+            <h3>建筑与空间设计</h3>
+            <p>方案阶段用体块推敲场地关系，深化阶段补充立面与材质，评审时直接旋转查看任意角度。</p>
+          </div>
+        </article>
+        <article class="scene">
+          <img src="https://images.unsplash.com/photo-1581093450021-4a7360e9a6b5?auto=format&fit=crop&w=480&q=80" alt="工业零部件三维模型的结构检查场景" loading="lazy" width="480" height="320">
+          <div class="scene-text">
+            <h3>工业制造</h3>
+            <p>把工程图纸转为可测量的三维模型，检查装配间隙与壁厚，提前发现结构冲突并导出 STL 用于打样。</p>
+          </div>
+        </article>
+        <article class="scene">
+          <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=480&q=80" alt="面向游戏与动画的低面数角色三维模型" loading="lazy" width="480" height="320">
+          <div class="scene-text">
+            <h3>游戏与动画资产</h3>
+            <p>按引擎面数规范建模，使用自动减面与重拓扑工具控制资源体积，UV 展开结果可直接进入贴图绘制。</p>
+          </div>
+        </article>
+        <article class="scene">
+          <img src="https://images.unsplash.com/photo-1557821552-17105176677c?auto=format&fit=crop&w=480&q=80" alt="展览展台的三维模型与灯光布置" loading="lazy" width="480" height="320">
+          <div class="scene-text">
+            <h3>展陈与活动</h3>
+            <p>展台与快闪空间在动工前完成三维搭建，预定灯光位置与观看动线，减少现场返工与材料浪费。</p>
+          </div>
+        </article>
+        <article class="scene">
+          <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=480&q=80" alt="课堂中使用在线3D建模工具进行教学演示" loading="lazy" width="480" height="320">
+          <div class="scene-text">
+            <h3>教育与培训</h3>
+            <p>学生无需配置高性能电脑，通过浏览器完成课程作业，教师可在线查看建模过程并逐帧注释。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 用户点评 -->
+  <section class="section" id="voices">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Voices</span>
+        <h2>团队怎么说：来自一线的建模体验</h2>
+        <p>我们整理了不同规模团队在引入星模云后的实际反馈，涵盖上手成本、协作效率与交付质量三个维度。</p>
+      </div>
+      <div class="quotes">
+        <blockquote class="quote">
+          <p>「以前新人要花两周熟悉插件和快捷键，现在一个下午就能在浏览器里完成第一个产品模型。对3d建模网站来说，这种上手速度很关键。」</p>
+          <p class="who">— 深圳某消费电子品牌 · 工业设计主管</p>
+        </blockquote>
+        <blockquote class="quote">
+          <p>「云端渲染队列帮我们把出图时间从隔夜变成当天，客户在评审会上提的意见，下午就能看到新版本的效果图。」</p>
+          <p class="who">— 杭州某空间设计事务所 · 项目负责人</p>
+        </blockquote>
+        <blockquote class="quote">
+          <p>「模型链接直接发给运营同事，他们旋转查看之后就能写卖点文案，沟通成本下降明显。」</p>
+          <p class="who">— 某家居电商团队 · 内容运营</p>
+        </blockquote>
+      </div>
+
+      <div class="panel" style="margin-top:2rem">
+        <div><b>1,240+</b><span>已上线的商业项目</span></div>
+        <div><b>4.8 / 5</b><span>团队使用满意度</span></div>
+        <div><b>31%</b><span>平均制作周期缩短</span></div>
+        <div><b>24h</b><span>技术支持响应</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section alt" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于在线3D建模的常见疑问</h2>
+        <p>以下是新团队在选型阶段最关心的几个问题，点击标题即可展开详细说明。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">在浏览器里建模会卡顿吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">星模云会根据设备自动切换渲染后端，中端笔记本也能流畅操作十万面级别的场景。复杂模型可以放入镜像模式，仅保留当前编辑区域的高精度显示，从而保持交互帧率稳定。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">我做好的3D模型归谁所有？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">模型及其衍生内容的版权完全属于创建者。平台仅提供存储、计算与协作服务，不会将你的模型用于公开素材库，也不会对外共享。导出文件可随时下载到本地保存。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">支持导入其他软件的项目文件吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">支持 glTF、FBX、OBJ、STL、USDZ 等格式导入，导入时会自动检测单位、坐标系与法线方向，并提供修复建议。若模型包含破坏性修改历史，导入后将以网格形式呈现。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">小团队有没有更合适的版本方案？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">三人以下团队可从免费工作区起步，包含基础建模工具与有限的云渲染额度；业务稳定后再按需升级，渲染额度与协作席位分别计量，避免为不使用的资源付费。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">渲染出的图片能直接用于商业投放吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">使用平台内置材质与基础模型库生成的渲染图可用于商业用途。如果你上传了第三方版权素材，需自行确认授权范围。导出时平台会附带一份素材来源清单便于留档。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>星模云 · 3d建模网站</h4>
+        <p style="font-size:.9rem;line-height:1.8">星模云专注于在线3D建模平台与云端渲染服务，帮助设计团队把三维内容的生产与协作搬到浏览器里完成。平台持续更新建模工具、材质素材与行业工作流模板。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#capability">平台能力</a></li>
+          <li><a href="#tools">工具矩阵</a></li>
+          <li><a href="#workflow">建模流程</a></li>
+          <li><a href="#scenes">行业场景</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门主题</h4>
+        <ul>
+          <li><a href="#tools">在线3D建模工具</a></li>
+          <li><a href="#tools">3D模型制作软件</a></li>
+          <li><a href="#scenes">产品三维可视化</a></li>
+          <li><a href="#workflow">云端渲染流程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li>商务合作：hello@xingmoyun.example</li>
+          <li>技术支持：support@xingmoyun.example</li>
+          <li>服务时间：工作日 09:00 – 21:00</li>
+          <li>办公地址：上海市浦东新区张江科技园</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 星模云 3d建模网站 · 保留所有权利</span>
+      <span>页面内容仅用于产品介绍与使用说明</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"星模云 3d建模网站",
+  "alternateName":"星模云在线3D建模平台",
+  "url":"https://www.xingmoyun.example/",
+  "description":"星模云是专业的3d建模网站，提供在线3D模型制作、云端渲染、材质库与团队协作，覆盖工业设计、建筑可视化、电商展示与游戏资产等场景。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"星模云",
+    "url":"https://www.xingmoyun.example/"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"在浏览器里建模会卡顿吗？","acceptedAnswer":{"@type":"Answer","text":"星模云会根据设备自动切换渲染后端，中端笔记本也能流畅操作十万面级别的场景，复杂模型可进入镜像模式保持帧率稳定。"}},
+    {"@type":"Question","name":"我做好的3D模型归谁所有？","acceptedAnswer":{"@type":"Answer","text":"模型及其衍生内容的版权完全属于创建者，平台仅提供存储、计算与协作服务，可随时下载导出。"}},
+    {"@type":"Question","name":"支持导入其他软件的项目文件吗？","acceptedAnswer":{"@type":"Answer","text":"支持 glTF、FBX、OBJ、STL、USDZ 等格式导入，并自动检测单位、坐标系与法线方向。"}},
+    {"@type":"Question","name":"小团队有没有更合适的版本方案？","acceptedAnswer":{"@type":"Answer","text":"三人以下团队可从免费工作区起步，业务稳定后按需升级，渲染额度与协作席位分别计量。"}},
+    {"@type":"Question","name":"渲染出的图片能直接用于商业投放吗？","acceptedAnswer":{"@type":"Answer","text":"使用平台内置材质与基础模型库生成的渲染图可用于商业用途，上传第三方版权素材需自行确认授权。"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var $ = function(s,c){return (c||document).querySelector(s);};
+  var $$ = function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s));};
+
+  /* Toast */
+  var toast = $('#toast'), toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2100);
+  }
+
+  /* 移动端导航折叠 */
+  var menuToggle = $('#menuToggle'), navLinks = $('#navLinks');
+  menuToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  $$('#navLinks a').forEach(function(a){
+    a.addEventListener('click', function(){
+      navLinks.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* 工具筛选 */
+  var tools = $$('.tool'), chips = $$('.chip'), searchInput = $('#toolSearch'), emptyTip = $('#emptyTip');
+  var currentTag = 'all';
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    tools.forEach(function(t){
+      var tagOk = currentTag === 'all' || t.getAttribute('data-tag') === currentTag;
+      var text = (t.getAttribute('data-name') + ' ' + t.textContent).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) > -1;
+      var show = tagOk && kwOk;
+      t.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.hidden = visible > 0;
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.classList.remove('active'); });
+      c.classList.add('active');
+      currentTag = c.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  $('#searchBtn').addEventListener('click', function(){
+    applyFilter();
+    showToast((searchInput.value.trim() ? '已搜索：' : '已显示全部') + (searchInput.value.trim() || '工具'));
+  });
+
+  /* 收藏切换 */
+  $$('.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '已收藏' : '收藏';
+      showToast(on ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  $$('.link-copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var name = btn.getAttribute('data-copy') || '工具';
+      var url = location.href.split('#')[0] + '#tools';
+      function done(){
+        btn.classList.add('done');
+        btn.textContent = '已复制';
+        showToast('「' + name + '」链接已复制到剪贴板');
+        setTimeout(function(){ btn.classList.remove('done'); btn.textContent = '复制链接'; }, 2000);
+      }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done, done);
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = url; ta.style.position='absolute'; ta.style.opacity='0';
+        document.body.appendChild(ta); ta.select();
+        try { document.execCommand('copy'); } catch(e){}
+        document.body.removeChild(ta);
+        done();
+      }
+    });
+  });
+
+  /* 点赞 */
+  var likeBtn = $('#likeBtn'), likeCount = $('#likeCount'), liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    var n = parseInt(likeCount.textContent, 10);
+    likeCount.textContent = liked ? n + 1 : n - 1;
+    likeBtn.classList.toggle('on', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    showToast(liked ? '感谢你的点赞' : '已取消点赞');
+  });
+
+  /* 分享 */
+  $('#shareBtn').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.share){
+      navigator.share({ title: document.title, url: url }).catch(function(){});
+    } else {
+      showToast('已准备好分享链接，可点击右侧「复制本页链接」');
+    }
+  });
+
+  /* 复制本页 */
+  $('#copyBtn').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('本页链接已复制'); }, function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* FAQ 折叠 */
+  $$('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 返回顶部 */
+  var toTop = $('#toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  }, { passive:true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+
+  /* 导航高亮 */
+  var sections = $$('main section[id]');
+  var linkMap = {};
+  $$('#navLinks a[href^="#"]').forEach(function(a){
+    linkMap[a.getAttribute('href').slice(1)] = a;
+  });
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        var link = linkMap[e.target.id];
+        if(!link) return;
+        if(e.isIntersecting){
+          $$('#navLinks a').forEach(function(a){ a.classList.remove('active'); });
+          link.classList.add('active');
+        }
+      });
+    }, { rootMargin:'-45% 0px -50% 0px' });
+    sections.forEach(function(s){ io.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
