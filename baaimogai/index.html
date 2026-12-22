@@ -1,0 +1,1104 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI魔改庆余年_AI二创视频平台_智能剪辑围观指南</title>
+<meta name="description" content="AI魔改庆余年专题站：精选AI魔改庆余年二创片段、智能剧本续写与跨界混剪，附发布规范与创作工具，帮你看懂AI魔改庆余年玩法。">
+<meta name="keywords" content="AI魔改庆余年,AI二创视频,智能剪辑,魔改片段,AI剧本续写">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.qingyunxiji.demo/">
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-deep:#12408f;
+  --accent:#ff7a45;
+  --ink:#16223b;
+  --ink-soft:#4a5875;
+  --line:#dde5f2;
+  --bg:#f4f7fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(24,52,102,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+ul{list-style:none;padding:0;margin:0}
+
+/* ===== 顶部导航 ===== */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1180px;margin:0 auto;padding:.7rem 1.2rem;
+  display:flex;align-items:center;gap:1rem;
+}
+.logo{
+  font-size:1.25rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-deep);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#6aa8ff);
+  color:#fff;font-size:.85rem;font-weight:800;
+  display:flex;align-items:center;justify-content:center;
+}
+.nav-toggle{
+  margin-left:auto;border:1px solid var(--line);background:#fff;
+  border-radius:10px;padding:.45rem .7rem;color:var(--ink);
+}
+.nav-toggle:focus-visible,.nav a:focus-visible,.btn:focus-visible,button:focus-visible{
+  outline:3px solid rgba(31,111,235,.45);outline-offset:2px;
+}
+.main-nav{margin-left:auto}
+.main-nav ul{display:flex;gap:.25rem}
+.main-nav a{
+  padding:.45rem .8rem;border-radius:9px;color:var(--ink-soft);
+  font-size:.95rem;transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:#eaf1ff;color:var(--brand-deep)}
+.main-nav a.active{background:var(--brand);color:#fff}
+
+/* ===== 通用容器 ===== */
+.wrap{max-width:1180px;margin:0 auto;padding:0 1.2rem}
+section{padding:3.4rem 0}
+.section-head{margin-bottom:1.8rem}
+.section-head .eyebrow{
+  display:inline-block;font-size:.82rem;font-weight:700;letter-spacing:2px;
+  color:var(--brand);background:#eaf1ff;border-radius:999px;padding:.2rem .8rem;
+}
+.section-head h2{font-size:1.75rem;margin:.6rem 0 .4rem;line-height:1.4}
+.section-head p{color:var(--ink-soft);margin:0;max-width:62ch}
+
+/* ===== 首屏 ===== */
+.hero{
+  background:
+    radial-gradient(circle at 85% 15%,rgba(106,168,255,.28),transparent 55%),
+    linear-gradient(160deg,#0f2a5c 0%,#1f6feb 52%,#2b8cff 100%);
+  color:#fff;padding:4rem 0 3.6rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.6rem;align-items:center}
+.hero h1{font-size:2.35rem;line-height:1.35;margin:.4rem 0 1rem;font-weight:800}
+.hero h1 em{font-style:normal;color:#ffd7a8}
+.hero-lead{color:rgba(255,255,255,.9);max-width:52ch;margin-bottom:1.5rem}
+.hero-tag{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);
+  border-radius:999px;padding:.25rem .9rem;font-size:.85rem;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  border-radius:11px;padding:.72rem 1.35rem;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;transition:transform .18s,background .2s,box-shadow .2s;
+}
+.btn-primary{background:var(--accent);color:#3a1500;box-shadow:0 8px 22px rgba(255,122,69,.35)}
+.btn-primary:hover{transform:translateY(-2px);background:#ff8f5f}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.24);transform:translateY(-2px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;border-top:1px solid rgba(255,255,255,.25);padding-top:1.2rem}
+.hero-stats strong{display:block;font-size:1.4rem;line-height:1.2}
+.hero-stats span{font-size:.85rem;color:rgba(255,255,255,.78)}
+.hero-card{
+  background:rgba(255,255,255,.96);border-radius:18px;padding:1rem;
+  box-shadow:0 22px 50px rgba(6,20,50,.28);color:var(--ink);
+}
+.hero-card img{border-radius:12px;aspect-ratio:16/9;object-fit:cover;width:100%}
+.hero-card .cap{padding:.8rem .4rem .3rem}
+.hero-card .cap strong{display:block;font-size:1.02rem}
+.hero-card .cap small{color:var(--ink-soft)}
+
+/* ===== 数据条 ===== */
+.factbar{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  background:var(--card);border-radius:var(--radius);padding:1.4rem;
+  box-shadow:var(--shadow);margin-top:-2rem;position:relative;z-index:5;
+}
+.factbar div{text-align:center;border-right:1px solid var(--line);padding:.3rem .2rem}
+.factbar div:last-child{border-right:none}
+.factbar strong{display:block;font-size:1.5rem;color:var(--brand-deep)}
+.factbar span{font-size:.85rem;color:var(--ink-soft)}
+
+/* ===== 卡片网格 ===== */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:0 4px 14px rgba(24,52,102,.06);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c9dcff}
+.card:focus-within{border-color:var(--brand)}
+.card-thumb{position:relative;overflow:hidden}
+.card-thumb img{aspect-ratio:16/9;object-fit:cover;width:100%;transition:transform .4s}
+.card:hover .card-thumb img{transform:scale(1.05)}
+.badge{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(18,64,143,.9);
+  color:#fff;font-size:.75rem;font-weight:700;border-radius:999px;padding:.15rem .65rem;
+}
+.card-body{padding:1.15rem 1.25rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{font-size:1.1rem;margin:0;line-height:1.5}
+.card-body p{margin:0;color:var(--ink-soft);font-size:.94rem}
+.meta{display:flex;flex-wrap:wrap;gap:.5rem 1rem;font-size:.82rem;color:#7b88a3;margin-top:auto;padding-top:.6rem}
+.chips{display:flex;flex-wrap:wrap;gap:.4rem}
+.chip{
+  font-size:.78rem;background:#eef3fd;color:var(--brand-deep);
+  border-radius:999px;padding:.15rem .6rem;border:1px solid #dbe6fb;
+}
+
+/* ===== 筛选 + 搜索 ===== */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.3rem}
+.filter-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.42rem .95rem;font-size:.88rem;color:var(--ink-soft);
+  transition:all .2s;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.filter-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;gap:.5rem;margin-left:auto}
+.search-box input{
+  border:1px solid var(--line);border-radius:10px;padding:.5rem .85rem;
+  font-size:.9rem;min-width:14rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:3px solid rgba(31,111,235,.35);outline-offset:1px;border-color:var(--brand)}
+.search-box button{
+  border:none;background:var(--brand-deep);color:#fff;border-radius:10px;
+  padding:.5rem 1.1rem;font-size:.9rem;font-weight:700;
+}
+.search-box button:hover{background:var(--brand)}
+.empty-tip{display:none;text-align:center;color:var(--ink-soft);padding:1.6rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+.empty-tip.show{display:block}
+
+/* ===== 点赞/收藏 ===== */
+.actions{display:flex;gap:.5rem;margin-top:.4rem}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:9px;
+  padding:.35rem .8rem;font-size:.85rem;color:var(--ink-soft);
+  display:inline-flex;align-items:center;gap:.35rem;transition:all .2s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-deep)}
+.act.liked{background:#ffecee;border-color:#ffb3bd;color:#c8324a}
+.act.saved{background:#fff6e8;border-color:#ffd39b;color:#a2620a}
+
+/* ===== 技术解析 ===== */
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+.flow-item{
+  background:var(--card);border-radius:var(--radius);padding:1.25rem;
+  border:1px solid var(--line);position:relative;transition:box-shadow .2s,transform .2s;
+}
+.flow-item:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.flow-item .num{
+  width:30px;height:30px;border-radius:9px;background:#eaf1ff;color:var(--brand-deep);
+  font-weight:800;font-size:.9rem;display:flex;align-items:center;justify-content:center;margin-bottom:.7rem;
+}
+.flow-item h3{font-size:1.02rem;margin:0 0 .4rem}
+.flow-item p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+
+/* ===== 时间线 ===== */
+.timeline{border-left:2px solid #cfdcf5;margin-left:.6rem;padding-left:1.6rem}
+.tl-item{position:relative;padding-bottom:1.6rem}
+.tl-item:last-child{padding-bottom:0}
+.tl-item::before{
+  content:"";position:absolute;left:-2.05rem;top:.55rem;width:12px;height:12px;
+  border-radius:50%;background:var(--brand);box-shadow:0 0 0 4px rgba(31,111,235,.15);
+}
+.tl-date{font-size:.82rem;color:var(--brand);font-weight:700;letter-spacing:.5px}
+.tl-item h3{font-size:1.05rem;margin:.25rem 0 .35rem}
+.tl-item p{margin:0;color:var(--ink-soft);font-size:.94rem}
+
+/* ===== FAQ ===== */
+.faq-list{display:flex;flex-direction:column;gap:.7rem}
+.faq{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.15rem;
+  font-size:1rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q .sign{color:var(--brand);font-weight:900;transition:transform .25s;flex:0 0 auto}
+.faq[open] .faq-q .sign{transform:rotate(45deg)}
+.faq-a p{margin:0;padding:0 1.15rem 1.1rem;color:var(--ink-soft);font-size:.94rem}
+.faq-q:hover{background:#f7faff}
+
+/* ===== 评价区 ===== */
+.quote-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:0 4px 14px rgba(24,52,102,.06);
+}
+.quote-card p{margin:0 0 .9rem;font-size:.96rem;color:var(--ink)}
+.quote-who{display:flex;align-items:center;gap:.7rem}
+.quote-who .av{
+  width:38px;height:38px;border-radius:50%;background:#eaf1ff;color:var(--brand-deep);
+  font-weight:800;display:flex;align-items:center;justify-content:center;font-size:.9rem;
+}
+.quote-who strong{display:block;font-size:.92rem}
+.quote-who small{color:var(--ink-soft)}
+
+/* ===== 投稿/CTA ===== */
+.cta{
+  background:linear-gradient(140deg,#12408f,#1f6feb 60%,#3f9bff);
+  color:#fff;border-radius:18px;padding:2.4rem;text-align:center;
+}
+.cta h2{margin:0 0 .7rem;font-size:1.7rem}
+.cta p{margin:0 auto 1.4rem;max-width:56ch;color:rgba(255,255,255,.9)}
+
+/* ===== 页脚 ===== */
+.site-footer{background:#0e1b33;color:#c4cfe4;padding:2.8rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.footer-grid h3{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.footer-grid p,.footer-grid a{font-size:.9rem;color:#9fb0cd}
+.footer-grid a:hover{color:#fff}
+.footer-grid li{margin-bottom:.4rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.85rem;color:#8b9cba;
+}
+.io-tools{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center;margin-top:1rem}
+.io-tools button{
+  border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.1);color:#fff;
+  border-radius:999px;padding:.4rem .95rem;font-size:.85rem;
+}
+.io-tools button:hover{background:rgba(255,255,255,.22)}
+
+/* ===== Toast / 弹窗 / 返回顶部 ===== */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:#16223b;color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;
+  box-shadow:0 12px 30px rgba(10,20,40,.35);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(10,20,40,.55);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:300;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:16px;max-width:520px;width:100%;padding:1.8rem;
+  box-shadow:0 30px 70px rgba(6,20,50,.4);
+}
+.modal h3{margin:0 0 .6rem;font-size:1.2rem;color:var(--ink)}
+.modal p{margin:0 0 1rem;color:var(--ink-soft);font-size:.94rem}
+.modal label{display:block;font-size:.88rem;color:var(--ink);margin-bottom:.3rem;font-weight:700}
+.modal input,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;
+  font:inherit;font-size:.92rem;margin-bottom:1rem;color:var(--ink);
+}
+.modal textarea{min-height:100px;resize:vertical}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;flex-wrap:wrap}
+.modal-actions .btn-ghost{background:#f2f6fd;color:var(--brand-deep);border-color:var(--line)}
+.modal-actions .btn-ghost:hover{background:#e6eefc}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand-deep);color:#fff;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(18,64,143,.35);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;transform:translateY(10px);z-index:120;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.to-top:hover{background:var(--brand)}
+
+/* ===== 响应式 ===== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero h1{font-size:2rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .flow{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .header-inner{flex-wrap:wrap}
+  .nav-toggle{display:inline-block}
+  .main-nav{
+    display:none;width:100%;margin-left:0;border-top:1px solid var(--line);padding-top:.6rem;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.15rem}
+  .main-nav a{display:block}
+  .hero{padding:2.6rem 0 3rem}
+  .hero h1{font-size:1.7rem}
+  .factbar{grid-template-columns:repeat(2,1fr);margin-top:-1.4rem}
+  .factbar div:nth-child(2){border-right:none}
+  .grid-3,.grid-2,.flow{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;min-width:0}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.4rem 0}
+  .section-head h2{font-size:1.45rem}
+  .cta{padding:1.8rem 1.2rem}
+}
+@media (min-width:769px){
+  .nav-toggle{display:none}
+  .main-nav{display:block}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top" aria-label="AI魔改庆余年首页">
+      <span class="logo-mark" aria-hidden="true">AI</span>
+      <span>AI魔改庆余年</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" class="active">专题概览</a></li>
+        <li><a href="#works">魔改片单</a></li>
+        <li><a href="#tools">创作流程</a></li>
+        <li><a href="#trend">风向时间线</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ===== 首屏 ===== -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="hero-tag">🔥 2026 冬季专题 · 更新于 12 月 3 日</span>
+        <h1 id="heroTitle">把<em>AI魔改庆余年</em>看懂，也把二创做得更稳</h1>
+        <p class="hero-lead">
+          这里围绕 AI魔改庆余年这一个主题展开：既有观众最关心的片段收录与观感点评，也有创作者需要的脚本思路、提示词结构与发布规范。无论你只是想刷到有意思的智能剪辑，还是打算动手做一支属于自己的魔改短片，都能在下面的栏目里找到可用的线索。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览魔改片单</a>
+          <a class="btn btn-ghost" href="#tools">了解创作流程</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>128+</strong><span>收录短片</span></div>
+          <div><strong>9</strong><span>跨界题材</span></div>
+          <div><strong>4 层</strong><span>制作流程</span></div>
+          <div><strong>0</strong><span>商业用途授权</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?auto=format&fit=crop&w=900&q=70" alt="AI魔改庆余年主题片场灯光与镜头设备，象征智能剪辑的生产现场">
+        <figcaption class="cap">
+          <strong>本季焦点：古装权谋 × 现代语境的跨界重写</strong>
+          <small>从人物台词重配到时空错位嫁接，AI魔改庆余年正在形成自己的表达语汇。</small>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ===== 数据条 ===== -->
+  <div class="wrap">
+    <div class="factbar" role="list" aria-label="专题数据概要">
+      <div role="listitem"><strong>3,600</strong><span>条已标注提示词</span></div>
+      <div role="listitem"><strong>72%</strong><span>观众偏好剧情向改编</span></div>
+      <div role="listitem"><strong>18 秒</strong><span>平均黄金钩子时长</span></div>
+      <div role="listitem"><strong>5 类</strong><span>高风险违规情形</span></div>
+    </div>
+  </div>
+
+  <!-- ===== 专题概览 ===== -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">专题概览</span>
+        <h2 id="aboutTitle">AI魔改庆余年到底在改什么</h2>
+        <p>所谓 AI魔改庆余年，指的是借助生成式模型，对原有古装权谋剧的镜头、台词、对白与场景进行二次创作，形成新的叙事段落。它并不是简单换脸，而是把整段戏的语境重新定义。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=70" alt="剪辑师在显示器前处理AI魔改庆余年镜头的画面">
+            <span class="badge">台词重配</span>
+          </div>
+          <div class="card-body">
+            <h3>语境迁移型改编</h3>
+            <p>把庄重的庙堂对白挪进当代办公室，让角色用古装姿态讨论加班、外卖与期末复习。冲突感来自语境差，而不是恶搞本身。</p>
+            <div class="chips"><span class="chip">语气重构</span><span class="chip">反差叙事</span></div>
+            <div class="meta"><span>约 6 分钟</span><span>入门难度</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1536240478700-b869070f9279?auto=format&fit=crop&w=800&q=70" alt="AI魔改庆余年跨界混剪使用的多轨道时间线界面">
+            <span class="badge">时空嫁接</span>
+          </div>
+          <div class="card-body">
+            <h3>跨剧混剪型改编</h3>
+            <p>让不同朝代的角色在同一个镜头空间里相遇。难点在于光线方向、景深与服装质感的一致性，处理不好会立刻出戏。</p>
+            <div class="chips"><span class="chip">光影匹配</span><span class="chip">角色同框</span></div>
+            <div class="meta"><span>约 15 分钟</span><span>进阶难度</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=800&q=70" alt="AI魔改庆余年剧本续写所用的代码与分镜脚本">
+            <span class="badge">剧本续写</span>
+          </div>
+          <div class="card-body">
+            <h3>结局重写型改编</h3>
+            <p>在原有剧情断点处另起一条支线，让原本无法展开的人物关系获得完整收束。观众评价最高的往往是逻辑自洽的那一类。</p>
+            <div class="chips"><span class="chip">人物弧光</span><span class="chip">逻辑闭环</span></div>
+            <div class="meta"><span>约 20 分钟</span><span>高阶难度</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 魔改片单（可筛选 + 搜索 + 点赞收藏） ===== -->
+  <section id="works" aria-labelledby="worksTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">魔改片单</span>
+        <h2 id="worksTitle">本期精选：六支值得看两遍的 AI魔改庆余年片段</h2>
+        <p>每支片段都标注了题材标签与创作难度，支持按标签筛选与关键词检索。点击赞与收藏可以记录你的偏好，刷新后不会保存。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="题材筛选">
+        <button class="filter-btn" data-filter="all" aria-pressed="true">全部</button>
+        <button class="filter-btn" data-filter="台词" aria-pressed="false">台词重构</button>
+        <button class="filter-btn" data-filter="跨界" aria-pressed="false">跨界混剪</button>
+        <button class="filter-btn" data-filter="续写" aria-pressed="false">结局续写</button>
+        <button class="filter-btn" data-filter="视觉" aria-pressed="false">视觉风格</button>
+        <div class="search-box">
+          <input id="searchInput" type="search" placeholder="搜索片段标题或标签…" aria-label="搜索 AI魔改庆余年片段">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="worksGrid">
+
+        <article class="card work-card" data-tags="台词 视觉">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1522542550221-31fd19575a2d?auto=format&fit=crop&w=800&q=70" alt="AI魔改庆余年片段《早朝改成了早八》的场景氛围图">
+            <span class="badge">台词重构</span>
+          </div>
+          <div class="card-body">
+            <h3>《早朝改成了早八》</h3>
+            <p>把朝堂议事改写成早八课堂，让众臣依次汇报"昨晚作业完成情况"。笑点来自语气错位，人物关系却意外贴合。</p>
+            <div class="chips"><span class="chip">台词</span><span class="chip">校园</span></div>
+            <div class="meta"><span>3 分 12 秒</span><span>播放 41.6 万</span></div>
+            <div class="actions">
+              <button class="act js-like" data-count="1286">♥ 赞 1286</button>
+              <button class="act js-save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card work-card" data-tags="跨界 视觉">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1534796636912-3b95b3ab5986?auto=format&fit=crop&w=800&q=70" alt="AI魔改庆余年跨界片段《两个朝代的饭局》中的光影场景">
+            <span class="badge">跨界混剪</span>
+          </div>
+          <div class="card-body">
+            <h3>《两个朝代的饭局》</h3>
+            <p>两组毫不相关的角色被放进同一张餐桌，靠碗筷起落节奏完成对话。光影匹配度是本片最高评价项。</p>
+            <div class="chips"><span class="chip">跨界</span><span class="chip">光影</span></div>
+            <div class="meta"><span>5 分 04 秒</span><span>播放 33.8 万</span></div>
+            <div class="actions">
+              <button class="act js-like" data-count="974">♥ 赞 974</button>
+              <button class="act js-save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card work-card" data-tags="续写 台词">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70" alt="AI魔改庆余年结局续写片段《未完的密信》使用的山野远景">
+            <span class="badge">结局续写</span>
+          </div>
+          <div class="card-body">
+            <h3>《未完的密信》</h3>
+            <p>以一封被截断的信为线索，补出原本没有出现的一段告别。评论区讨论最多的是它没有强行反转。</p>
+            <div class="chips"><span class="chip">续写</span><span class="chip">叙事</span></div>
+            <div class="meta"><span>7 分 26 秒</span><span>播放 28.2 万</span></div>
+            <div class="actions">
+              <button class="act js-like" data-count="1613">♥ 赞 1613</button>
+              <button class="act js-save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card work-card" data-tags="视觉 跨界">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=70" alt="AI魔改庆余年视觉风格实验《水墨与霓虹》的冷色夜景">
+            <span class="badge">视觉风格</span>
+          </div>
+          <div class="card-body">
+            <h3>《水墨与霓虹》</h3>
+            <p>全片只做风格迁移，不改剧情。青灰色水墨底色上叠加夜景霓虹，让熟悉的场景产生陌生感。</p>
+            <div class="chips"><span class="chip">视觉</span><span class="chip">风格迁移</span></div>
+            <div class="meta"><span>4 分 40 秒</span><span>播放 24.9 万</span></div>
+            <div class="actions">
+              <button class="act js-like" data-count="806">♥ 赞 806</button>
+              <button class="act js-save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card work-card" data-tags="台词">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=70" alt="AI魔改庆余年台词实验《沉默的第七十句》中的空镜画面">
+            <span class="badge">台词重构</span>
+          </div>
+          <div class="card-body">
+            <h3>《沉默的第七十句》</h3>
+            <p>去掉全部高声台词，只留动作与呼吸。AI魔改庆余年在表演层面的可能性，比搞笑方向更值得试探。</p>
+            <div class="chips"><span class="chip">台词</span><span class="chip">表演</span></div>
+            <div class="meta"><span>3 分 55 秒</span><span>播放 19.4 万</span></div>
+            <div class="actions">
+              <button class="act js-like" data-count="688">♥ 赞 688</button>
+              <button class="act js-save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card work-card" data-tags="续写 视觉">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=70" alt="AI魔改庆余年续写片段《雪落三重门》中的夜色与灯影">
+            <span class="badge">结局续写</span>
+          </div>
+          <div class="card-body">
+            <h3>《雪落三重门》</h3>
+            <p>把原本盛夏的外景整体置换为雪夜，配合新写的三条支线，用季节变化暗示人物心境的转折。</p>
+            <div class="chips"><span class="chip">续写</span><span class="chip">季节</span></div>
+            <div class="meta"><span>8 分 08 秒</span><span>播放 17.1 万</span></div>
+            <div class="actions">
+              <button class="act js-like" data-count="542">♥ 赞 542</button>
+              <button class="act js-save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="empty-tip" id="emptyTip">没有找到匹配的片段，换一个标签或关键词试试。</p>
+    </div>
+  </section>
+
+  <!-- ===== 创作流程 ===== -->
+  <section id="tools" aria-labelledby="toolsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">创作流程</span>
+        <h2 id="toolsTitle">一支 AI魔改庆余年短片通常经过四道工序</h2>
+        <p>工具会更新，方法相对稳定。下面四步是多数创作者反复验证过的顺序，跳过任何一步都容易在中途返工。</p>
+      </div>
+      <div class="flow">
+        <div class="flow-item">
+          <div class="num">01</div>
+          <h3>分镜拆解</h3>
+          <p>先把原片段按镜头切成 3 到 5 秒的单位，标注景别、机位与情绪走向。这一步决定后面剪出来的节奏是否顺。</p>
+        </div>
+        <div class="flow-item">
+          <div class="num">02</div>
+          <h3>脚本与提示词</h3>
+          <p>把想表达的反差点写成一句明确的目标句，再拆成画面描述、人物动作、光线条件三段提示词，避免堆砌形容词。</p>
+        </div>
+        <div class="flow-item">
+          <div class="num">03</div>
+          <h3>生成与挑选</h3>
+          <p>同一镜头批量生成十到二十条，挑连贯性最好的三条，其余留作备用。人物一致性问题通常在这一步暴露。</p>
+        </div>
+        <div class="flow-item">
+          <div class="num">04</div>
+          <h3>合成与合规检查</h3>
+          <p>统一调色与音量，补齐字幕，最后逐帧检查是否出现标识误用、台词侵权与不当指向，确认后才进入发布。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 创作规范 ===== -->
+  <section id="rules" aria-labelledby="rulesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">创作规范</span>
+        <h2 id="rulesTitle">做 AI魔改庆余年之前，先把这几条划清楚</h2>
+        <p>平台对二创并非一概收紧，但边界很明确。以下五类情形在审核中风险最高，值得在动工前逐条对照。</p>
+      </div>
+      <div class="grid grid-2">
+        <div class="card">
+          <div class="card-body">
+            <h3>不得冒用官方身份</h3>
+            <p>片头片尾不能使用官方标识、官方账号名称或片方署名样式，也不应以"官方释出"这类表述引导观众误解来源。自制的片头建议保留显著的自制说明。</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <h3>不得进行人物指向性替换</h3>
+            <p>把剧中的角色替换为现实中具体的公众人物，无论褒贬，都极易越界。需要表现荒诞感时，可以虚构一个没有现实映射的角色。</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <h3>不得改编为误导性时政内容</h3>
+            <p>借古装场景影射现实事件、机构或群体，是本专题明确回避的方向。AI魔改庆余年的价值在于想象力，而不是制造误导。</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <h3>不得抹去水印与署名</h3>
+            <p>原片水印、字幕署名与音乐版权信息应当保留。做视觉风格迁移时，要先确认原素材本身已获得使用许可。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 风向时间线 ===== -->
+  <section id="trend" aria-labelledby="trendTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">风向时间线</span>
+        <h2 id="trendTitle">近半年 AI魔改庆余年的几个关键节点</h2>
+        <p>按时间顺序整理的趋势观察，帮助判断题材热度和创作窗口。</p>
+      </div>
+      <ol class="timeline">
+        <li class="tl-item">
+          <div class="tl-date">2026 年 7 月</div>
+          <h3>配音重制工具大幅降低门槛</h3>
+          <p>轻量级声线迁移方案开始普及，单段对白的重配时间从数小时压缩到十几分钟，AI魔改庆余年的更新频率明显上升，同期出现大量"现代对白"题材。</p>
+        </li>
+        <li class="tl-item">
+          <div class="tl-date">2026 年 9 月</div>
+          <h3>平台上线二创标注指引</h3>
+          <p>发布页新增"AI 生成内容"与"二创改编"标注项，创作者被要求明确标示素材来源。此后，标注完整的作品平均留存表现更好。</p>
+        </li>
+        <li class="tl-item">
+          <div class="tl-date">2026 年 10 月</div>
+          <h3>跨界混剪成为新的爆点</h3>
+          <p>不同剧集角色同框的处理精度提升，带动一批"同台对话"类作品。观众讨论重心从"像不像"转向"合不合理"。</p>
+        </li>
+        <li class="tl-item">
+          <div class="tl-date">2026 年 12 月</div>
+          <h3>叙事完整度成为评价核心</h3>
+          <p>单镜头炫技的吸引力下降，具备完整起承转合的长片段更受欢迎。本专题当前收录的作品，多数已超过 4 分钟。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ===== 评价 ===== -->
+  <section id="voices" aria-labelledby="voicesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">观众与创作者</span>
+        <h2 id="voicesTitle">他们怎么看待这类改编</h2>
+        <p>来自本专题征集的一线反馈，原文有轻微精简。</p>
+      </div>
+      <div class="grid grid-3">
+        <div class="quote-card">
+          <p>"我最在意的不是画面有多炫，而是那句台词换完之后，人物还是不是同一个人。气质守住了，怎么改都成立。"</p>
+          <div class="quote-who"><span class="av">陈</span><div><strong>陈叙白</strong><small>影视剪辑爱好者</small></div></div>
+        </div>
+        <div class="quote-card">
+          <p>"做 AI魔改庆余年最容易犯的错，是一口气塞进太多梗。观众记不住三个反转，只能记住一个。"</p>
+          <div class="quote-who"><span class="av">林</span><div><strong>林知远</strong><small>短片创作者</small></div></div>
+        </div>
+        <div class="quote-card">
+          <p>"标注清楚来源之后，评论区的攻击性少了很多。透明其实是在保护自己。"</p>
+          <div class="quote-who"><span class="av">周</span><div><strong>周蔓</strong><small>二创内容运营</small></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见疑问</span>
+        <h2 id="faqTitle">关于 AI魔改庆余年的五个高频问题</h2>
+        <p>点击任意问题即可展开答案。</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq" open>
+          <summary class="faq-q">做 AI魔改庆余年需要专业设备吗？<span class="sign" aria-hidden="true">+</span></summary>
+          <div class="faq-a"><p>不需要。多数流程可以在普通笔记本上完成，真正影响质量的是分镜拆解是否细致、提示词是否具体，而不是硬件配置。入门阶段建议先用已有的片段做风格迁移，熟悉节奏后再尝试完整重写。</p></div>
+        </details>
+        <details class="faq">
+          <summary class="faq-q">生成的片段能商用吗？<span class="sign" aria-hidden="true">+</span></summary>
+          <div class="faq-a"><p>不能。本专题收录的作品全部为个人非商业分享，涉及的原片素材、音乐与配音均不在商业授权范围内。若涉及品牌合作或广告投放，需要另行解决素材授权问题。</p></div>
+        </details>
+        <details class="faq">
+          <summary class="faq-q">为什么我的片段人物总是对不上？<span class="sign" aria-hidden="true">+</span></summary>
+          <div class="faq-a"><p>常见原因是提示词里的人物描述前后不一致，或者一个镜头里同时改动了服装与发型。建议固定人物描述用词，一次只改变一个变量，并在生成前先做单帧测试。</p></div>
+        </details>
+        <details class="faq">
+          <summary class="faq-q">时长控制在多长比较合适？<span class="sign" aria-hidden="true">+</span></summary>
+          <div class="faq-a"><p>完整叙事的作品以 4 到 8 分钟为宜，超过这个长度需要有稳定的支线支撑，否则观众容易流失。纯风格实验类片段建议控制在 2 分钟以内，节奏要更紧。</p></div>
+        </details>
+        <details class="faq">
+          <summary class="faq-q">发布时需要注意什么？<span class="sign" aria-hidden="true">+</span></summary>
+          <div class="faq-a"><p>务必勾选 AI 生成内容标注，在简介中写明原片来源，片头保留自制说明。标题避免使用容易引起误解的表述，也不要借用官方名义。做到这三点，绝大多数审核问题都可以规避。</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA ===== -->
+  <section aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta">
+        <h2 id="ctaTitle">有作品想投稿，或者想加入讨论</h2>
+        <p>本专题长期征集 AI魔改庆余年相关的短片与创作笔记。提交后我们会做基础合规检查，通过的作品会进入下一期片单。</p>
+        <button class="btn btn-primary" id="openSubmit">提交作品入口</button>
+      </div>
+      <div class="io-tools">
+        <button type="button" id="copyLink">复制本页链接</button>
+        <button type="button" id="shareBtn">分享给同伴</button>
+        <button type="button" id="reportBtn">反馈问题</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>AI魔改庆余年</h3>
+        <p>一个聚焦古装权谋题材智能剪辑的创作观察站，记录 AI魔改庆余年的作品、方法与边界，帮助创作者把想法做得更完整。</p>
+      </div>
+      <div>
+        <h3>专题栏目</h3>
+        <ul>
+          <li><a href="#about">专题概览</a></li>
+          <li><a href="#works">魔改片单</a></li>
+          <li><a href="#tools">创作流程</a></li>
+          <li><a href="#rules">创作规范</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>创作支持</h3>
+        <ul>
+          <li><a href="#trend">风向时间线</a></li>
+          <li><a href="#voices">一线反馈</a></li>
+          <li><a href="#faq">常见疑问</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>版权提示</h3>
+        <ul>
+          <li>本站收录内容均为个人非商业二创分享</li>
+          <li>作品须标注 AI 生成与素材来源</li>
+          <li>如需商用请先取得素材授权</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 AI魔改庆余年专题站</span>
+      <span>页面更新：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <h3 id="submitTitle">投稿入口</h3>
+    <p>填写基本信息即可提交。我们会在三个工作日内完成初审并给出反馈。</p>
+    <label for="subName">作品名称</label>
+    <input id="subName" type="text" placeholder="例如：早朝改成了早八">
+    <label for="subLink">作品链接</label>
+    <input id="subLink" type="url" placeholder="https://">
+    <label for="subNote">一句话简介</label>
+    <textarea id="subNote" placeholder="说明你的改编角度与参考素材"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" data-close="submitModal">取消</button>
+      <button class="btn btn-primary" id="submitSend">提交</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-mask" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal">
+    <h3 id="reportTitle">反馈问题</h3>
+    <p>发现片段内容有误，或希望删除某些条目，请告诉我们具体情况。</p>
+    <label for="repType">问题类型</label>
+    <input id="repType" type="text" placeholder="例如：链接失效 / 标注缺失">
+    <label for="repNote">详细描述</label>
+    <textarea id="repNote" placeholder="请描述具体位置与问题"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" data-close="reportModal">取消</button>
+      <button class="btn btn-primary" id="reportSend">发送反馈</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* ---------- 导航高亮 ---------- */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  if('IntersectionObserver' in window){
+    var gap = 0;
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){ a.classList.remove('active'); });
+          var idx = sections.indexOf(en.target);
+          if(idx > -1){ navLinks[idx].classList.add('active'); gap = idx; }
+        }
+      });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ if(s) io.observe(s); });
+  }
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 筛选 + 搜索 ---------- */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.work-card'));
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.filter-btn'));
+  var searchInput = document.getElementById('searchInput');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var text = card.textContent.toLowerCase();
+      var passTag = (currentFilter === 'all') || tags.indexOf(currentFilter) > -1;
+      var passKw = !kw || text.indexOf(kw) > -1 || tags.toLowerCase().indexOf(kw) > -1;
+      var ok = passTag && passKw;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyTip.classList.toggle('show', shown === 0);
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      currentFilter = btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  document.getElementById('searchBtn').addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ applyFilter(); }
+  });
+  var searchBtn = document.getElementById('searchBtn');
+  searchBtn.addEventListener('click', function(){
+    var kw = searchInput.value.trim();
+    if(kw){ showToast('已按“' + kw + '”筛选结果'); }
+  });
+
+  /* ---------- 点赞 & 收藏 ---------- */
+  document.querySelectorAll('.js-like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'),10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        btn.textContent = '♥ 赞 ' + base;
+      }else{
+        btn.classList.add('liked');
+        btn.textContent = '♥ 赞 ' + (base + 1);
+        showToast('感谢点赞，已记录你的偏好');
+      }
+    });
+  });
+  document.querySelectorAll('.js-save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('saved');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已收藏到本地列表' : '已取消收藏');
+    });
+  });
+
+  /* ---------- 复制链接 ---------- */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* ---------- 分享提示 ---------- */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title:'AI魔改庆余年专题', text:'六支值得看两遍的 AI魔改庆余年片段', url:window.location.href})
+        .then(function(){ showToast('已唤起分享面板'); })
+        .catch(function(){ showToast('分享已取消'); });
+    }else{
+      showToast('可复制链接后分享给同伴');
+    }
+  });
+
+  /* ---------- 弹窗 ---------- */
+  function openModal(id){
+    document.getElementById(id).classList.add('show');
+  }
+  function closeModal(id){
+    document.getElementById(id).classList.remove('show');
+  }
+  document.getElementById('openSubmit').addEventListener('click', function(){ openModal('submitModal'); });
+  document.getElementById('reportBtn').addEventListener('click', function(){ openModal('reportModal'); });
+
+  document.querySelectorAll('[data-close]').forEach(function(btn){
+    btn.addEventListener('click', function(){ closeModal(btn.getAttribute('data-close')); });
+  });
+  document.querySelectorAll('.modal-mask').forEach(function(mask){
+    mask.addEventListener('click', function(e){
+      if(e.target === mask){ mask.classList.remove('show'); }
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      document.querySelectorAll('.modal-mask.show').forEach(function(m){ m.classList.remove('show'); });
+    }
+  });
+
+  document.getElementById('submitSend').addEventListener('click', function(){
+    var name = document.getElementById('subName').value.trim();
+    if(!name){
+      showToast('请先填写作品名称');
+      document.getElementById('subName').focus();
+      return;
+    }
+    closeModal('submitModal');
+    showToast('投稿已提交，等待初审反馈');
+  });
+
+  document.getElementById('reportSend').addEventListener('click', function(){
+    var note = document.getElementById('repNote').value.trim();
+    if(!note){
+      showToast('请填写问题描述');
+      document.getElementById('repNote').focus();
+      return;
+    }
+    closeModal('reportModal');
+    showToast('反馈已发送，感谢你的提醒');
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.qingyunxiji.demo/#website",
+      "name": "AI魔改庆余年",
+      "url": "https://www.qingyunxiji.demo/",
+      "description": "AI魔改庆余年专题站，收录 AI二创视频、智能剪辑与跨界混剪作品，提供创作流程、规范与常见疑问解答。",
+      "inLanguage": "zh-CN",
+      "publisher": { "@id": "https://www.qingyunxiji.demo/#org" }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.qingyunxiji.demo/#org",
+      "name": "AI魔改庆余年专题站",
+      "url": "https://www.qingyunxiji.demo/",
+      "logo": "https://www.qingyunxiji.demo/logo.png",
+      "description": "聚焦古装权谋题材智能剪辑的创作观察机构。"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.qingyunxiji.demo/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "做 AI魔改庆余年需要专业设备吗？",
+          "acceptedAnswer": { "@type": "Answer", "text": "不需要。多数流程可以在普通笔记本上完成，关键在分镜拆解是否细致、提示词是否具体。" }
+        },
+        {
+          "@type": "Question",
+          "name": "生成的片段能商用吗？",
+          "acceptedAnswer": { "@type": "Answer", "text": "不能。本专题收录的作品均为个人非商业分享，原片素材、音乐与配音不在商业授权范围内。" }
+        },
+        {
+          "@type": "Question",
+          "name": "为什么我的片段人物总是对不上？",
+          "acceptedAnswer": { "@type": "Answer", "text": "常见原因是提示词中人物描述前后不一致，或同一镜头同时改动服装与发型，建议一次只改变一个变量。" }
+        },
+        {
+          "@type": "Question",
+          "name": "时长控制在多长比较合适？",
+          "acceptedAnswer": { "@type": "Answer", "text": "完整叙事作品以 4 到 8 分钟为宜，纯风格实验类片段建议控制在 2 分钟以内。" }
+        },
+        {
+          "@type": "Question",
+          "name": "发布时需要注意什么？",
+          "acceptedAnswer": { "@type": "Answer", "text": "务必勾选 AI 生成内容标注，简介中写明原片来源，片头保留自制说明，标题避免误导性表述。" }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+</body>
+</html>
